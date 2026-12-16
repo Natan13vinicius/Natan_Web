@@ -638,9 +638,9 @@
                       <span>MySQL</span>
                       <span>JavaScript</span>
                     </div>
-                    <p class="small">Desenvolvi o site da IESSP em WordPress, com área de membros para o conteúdo EAD.<br><br>
-                      Cursos, turmas, alunos e matrículas ficam num plugin próprio. No painel, a equipe acompanha o status da matrícula, a forma de pagamento, as parcelas e libera o acesso ao curso quando a situação financeira permite.<br><br>
-                      A matrícula ligada ao sistema de pagamento está em automação: o acesso ao EAD segue o status da matrícula e o pagamento.
+                    <p class="small">O site da IESSP já era WordPress, com área de membros para o EAD. O problema era a operação: curso, turma, aluno e matrícula estavam espalhados em plugin de formulário, banco do JetEngine e ajuste manual. A equipe precisava de um lugar só.<br><br>
+                      Escrevi o plugin que concentra isso. No painel, a gestão vê cursos, turmas, alunos e cada matrícula com status, forma de pagamento, valor e parcelas. O acesso ao EAD não é um botão solto: a matrícula precisa estar ativa e o pagamento pago, parcelado ou isento. Quem está pendente não entra no conteúdo.<br><br>
+                      A ligação da matrícula com o sistema de pagamento é o que está em automação agora. A regra de acesso já está no plugin, para o financeiro e o EAD não divergirem quando o pagamento entrar sozinho.
                     </p>
                   </figcaption>
                 </figure>
@@ -662,9 +662,9 @@
                       <span>JavaScript</span>
                       <span>MySQL</span>
                     </div>
-                    <p class="small">Loja WooCommerce da Flora Urbana.<br><br>
-                      Fiz o tema da vitrine e o plugin do painel administrativo. A operação do dia a dia passa por esse painel: pedidos, produtos, packs, cupons, promoções, campanhas, newsletter, leads de WhatsApp, recompensas e avisos de estoque.<br><br>
-                      O tema cobre a home, a listagem, o carrinho e o checkout.
+                    <p class="small">A Flora Urbana é uma loja WooCommerce em produção. O wp-admin padrão não servia para quem opera o dia: pedido, produto, promoção e atendimento ficavam em telas diferentes, feitas para desenvolvedor.<br><br>
+                      Fiz as duas peças que a loja usa. O tema é a vitrine: home, listagem, carrinho e checkout. O plugin é o painel da operação: pedidos, produtos, packs, cupons, promoções, campanhas, newsletter, leads de WhatsApp, recompensas e aviso de estoque. Quem vende entra nesse painel, não no wp-admin.<br><br>
+                      A escolha foi estender o WooCommerce que já vendia, em vez de trocar a loja no meio da operação. O que muda é a tela de quem trabalha e a vitrine de quem compra.
                     </p>
                   </figcaption>
                 </figure>
@@ -687,8 +687,8 @@
                       <span>PostgreSQL</span>
                       <span>MySQL</span>
                     </div>
-                    <p class="small">Dashboard comercial da SL91, em Next.js.<br><br>
-                      O painel lê a base comercial legada e mostra, por praça e período, vidas, contratos, valor de adesão e o comparativo do dia. O login fica separado dessa base.<br><br>
+                    <p class="small">O comercial da SL91 já tinha os números numa base antiga. O que faltava era uma leitura direta: quantas vidas, quantos contratos, quanto entrou de adesão, e como o dia se compara, por praça e por período.<br><br>
+                      Montei o dashboard em Next.js lendo essa base, sem reescrever o sistema que já grava a venda. O login fica num banco separado. Quem abre o relatório não usa a credencial da base legada, e a consulta é só leitura.<br><br>
                       Uso interno da operação. Não há link público.
                     </p>
                   </figcaption>
@@ -713,8 +713,8 @@
                       <span>TypeScript</span>
                       <span>Playwright</span>
                     </div>
-                    <p class="small">Painel da operação da SL91. A interface é Next.js e o backend é NestJS.<br><br>
-                      O operador dispara e acompanha as rotinas de adesão, cobrança, boletos, cancelamentos, odonto e contratos de administradoras, com histórico, agenda e log em tempo real.<br><br>
+                    <p class="small">A operação da SL91 dependia de rotinas separadas: adesão, cobrança, boleto, cancelamento, odonto e contrato de administradora. Cada uma rodava no seu canto. Quando falhava, alguém descobria depois.<br><br>
+                      Juntei isso num painel. A tela é Next.js, o backend é NestJS. O operador dispara a rotina, vê o histórico, agenda a próxima e acompanha o log em tempo real. O que quebrou aparece na hora, com o passo em que parou, em vez de um script mudo.<br><br>
                       Uso interno da operação. Não há link público.
                     </p>
                   </figcaption>
