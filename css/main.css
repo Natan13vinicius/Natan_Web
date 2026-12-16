@@ -4437,4 +4437,54 @@ form textarea:required:valid {
 /* Features Socials End */
 /* ------------------------------------------------*/
 
+/* Título e stack visíveis no card, sem cobrir o texto da imagem */
+.gallery__descr--visible {
+  padding: 1.2rem 1.4rem 1.4rem;
+}
+.gallery__descr--visible h5,
+.gallery__descr--visible h5 a {
+  display: block;
+  margin: 0 0 0.8rem;
+  font: normal 700 1.8rem/1.25 var(--_font-accent);
+  color: #fff;
+  white-space: normal;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.85);
+}
+.gallery__descr--visible .stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.gallery__descr--visible .stack span {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.78);
+  color: #fff;
+  font: normal 600 1.3rem/1.2 var(--_font-default);
+  white-space: nowrap;
+}
+
+.pswp__caption {
+  max-height: 48vh;
+  overflow-y: auto;
+}
+.pswp__caption__center .stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.pswp__caption__center .stack span {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #fff;
+  font: normal 600 1.3rem/1.2 var(--_font-default);
+  white-space: nowrap;
+}
+
 /
