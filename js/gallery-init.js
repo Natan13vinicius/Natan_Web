@@ -41,8 +41,9 @@ var initPhotoSwipeFromDOM = function(gallerySelector) {
 
 
             if(figureEl.children.length > 1) {
-                // <figcaption> content
-                item.title = figureEl.children[1].innerHTML;
+                // <figcaption> content, with the project image on top of the fullscreen text
+                var coverSrc = linkEl.getAttribute('href');
+                item.title = '<img class="pswp__cover" alt="" src="' + coverSrc + '">' + figureEl.children[1].innerHTML;
             }
 
             if(linkEl.children.length > 0) {
